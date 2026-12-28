@@ -1,7 +1,7 @@
 examples in skills: 1
 question after data: 1
 ok to be unsure: 1
-guranteed execution turned to hooks: 1
+guranteed execution → hooks: 1
 
 ### Sources
 
