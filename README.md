@@ -1,5 +1,10 @@
-## Sources
+examples in skills: 1
+question after data: 1
 
-**https://www.youtube.com/@ModernSoftwareEngineeringYT**
+### Sources
 
-**https://notebooklm.google.com/notebook/34ab9b88-be9a-486e-bb9c-d57d190491fb**
+1: youtu.be/6VjeXzvpoJo
+
+**www.youtube.com/@ModernSoftwareEngineeringYT**
+
+**notebooklm.google.com/notebook/34ab9b88-be9a-486e-bb9c-d57d190491fb**
